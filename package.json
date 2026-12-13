@@ -1,7 +1,7 @@
 {
   "name": "video-trader",
   "version": "1.0.0",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "scripts": {
     "dev": "nest start --watch",
     "setup:dev": "npm run db:create && npm run db:migrate && npm run media:generate && npm run db:seed",
