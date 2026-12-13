@@ -1,0 +1,10 @@
+{
+  "extends": "./server/tsconfig.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "noEmit": true,
+    "incremental": false,
+    "lib": ["ES2023", "DOM"]
+  },
+  "include": ["server/**/*.ts", "scripts/**/*.ts", "e2e/**/*.ts", "vitest.config.ts", "playwright.config.ts"]
+}

@@ -1,0 +1,24 @@
+node_modules/
+.next/
+dist/
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env*.local
+npm-debug.log*
+.DS_Store
+.idea/workspace.xml
+
+# Media (uploads, renditions, posters, generated test videos)
+/media/
+
+# Test output
+test-results/
+playwright-report/
+coverage/
+
+# Assistant config files
+CLAUDE.md
+AGENTS.md
+.claude/
+package-lock.json

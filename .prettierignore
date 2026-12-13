@@ -1,0 +1,11 @@
+node_modules/
+.next/
+dist/
+media/
+drizzle/
+coverage/
+test-results/
+playwright-report/
+package-lock.json
+next-env.d.ts
+.idea/
